@@ -57,7 +57,7 @@
       <text x="70" y="140" class="stat-label" text-anchor="middle" dominant-baseline="central">⭐ Stars</text>
       
       <!-- Repos -->
-      <text x="190" y="100" class="stat-num" text-anchor="middle" dominant-baseline="central">8</text>
+      <text x="190" y="100" class="stat-num" text-anchor="middle" dominant-baseline="central">11</text>
       <text x="190" y="140" class="stat-label" text-anchor="middle" dominant-baseline="central">📦 Repos</text>
       
       <!-- Followers -->
@@ -76,24 +76,24 @@
       <g transform="translate(30, 70)">
         <text x="0" y="10" class="lang-label" dominant-baseline="central">TypeScript</text>
         <rect x="100" y="2" width="220" height="16" rx="8" fill="#F0F0F0"/>
-        <rect x="100" y="2" width="132" height="16" rx="8" class="bar-grow bar-1"/>
-        <text x="335" y="10" class="lang-pct" dominant-baseline="central">60%</text>
+        <rect x="100" y="2" width="94" height="16" rx="8" class="bar-grow bar-1"/>
+        <text x="335" y="10" class="lang-pct" dominant-baseline="central">42%</text>
       </g>
       
       <!-- Top Lang 2 -->
       <g transform="translate(30, 100)">
         <text x="0" y="10" class="lang-label" dominant-baseline="central">Java</text>
         <rect x="100" y="2" width="220" height="16" rx="8" fill="#F0F0F0"/>
-        <rect x="100" y="2" width="44" height="16" rx="8" class="bar-grow bar-2"/>
-        <text x="335" y="10" class="lang-pct" dominant-baseline="central">20%</text>
+        <rect x="100" y="2" width="31" height="16" rx="8" class="bar-grow bar-2"/>
+        <text x="335" y="10" class="lang-pct" dominant-baseline="central">14%</text>
       </g>
       
       <!-- Top Lang 3 -->
       <g transform="translate(30, 130)">
         <text x="0" y="10" class="lang-label" dominant-baseline="central">Python</text>
         <rect x="100" y="2" width="220" height="16" rx="8" fill="#F0F0F0"/>
-        <rect x="100" y="2" width="44" height="16" rx="8" class="bar-grow bar-3"/>
-        <text x="335" y="10" class="lang-pct" dominant-baseline="central">20%</text>
+        <rect x="100" y="2" width="31" height="16" rx="8" class="bar-grow bar-3"/>
+        <text x="335" y="10" class="lang-pct" dominant-baseline="central">14%</text>
       </g>
     </g>
   </g>
@@ -107,28 +107,28 @@
       <!-- Log 1 -->
       <g transform="translate(30, 75)">
         <rect width="8" height="8" rx="4" fill="#FFB347"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 12]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">pr</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">lugtype</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Opened PR</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 13]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">yasb-wallpaper..</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
       
       <!-- Log 2 -->
       <g transform="translate(30, 105)">
         <rect width="8" height="8" rx="4" fill="#50E3C2"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Nov 23]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">star</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">VIctory</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Starred the repository</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 13]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">create</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">windhawk-mods</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Created branch</text>
       </g>
       
       <!-- Log 3 -->
       <g transform="translate(30, 135)">
         <rect width="8" height="8" rx="4" fill="#4A90E2"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Nov 18]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">star</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">awesome-linux-..</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Starred the repository</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 13]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">yasb-wallpaper..</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
     </g>
   </g>
