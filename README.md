@@ -1,3 +1,14 @@
+# Sreejith S H
+
+I build web apps, Windows desktop tools, and interactive projects. See my [portfolio](https://dr-writes-alot.github.io/Portfolio/) for project write-ups.
+
+| Project | What to try |
+| --- | --- |
+| [SnapHarbor](https://github.com/DR-WRITES-ALOT/SnapHarbor) | Transfer Android photos to Windows over USB. |
+| [Eeveelution Boot](https://github.com/DR-WRITES-ALOT/eeveelution-boot) | Preview an animated Rust UEFI boot selector or try it in QEMU. |
+| [YASB Wallpaper Gallery](https://github.com/DR-WRITES-ALOT/yasb-wallpaper-gallery) | Browse wallpapers and preview the circular reveal on Windows 11. |
+| [FLOW](https://github.com/DR-WRITES-ALOT/FLOW) | Run a seeded transit journey and try a disruption recovery. |
+
 <div align="center">
 
   <!-- The Playful Hero Hook -->
@@ -11,9 +22,8 @@
   <br/><br/>
 
   <!-- The Lab (Projects) -->
-  <a href="https://github.com/DR-WRITES-ALOT/SnapHarbor">
-    <img src="./assets/jules-projects.svg" alt="In The Lab (Projects)" width="100%" />
-  </a>
+
+  <img src="./assets/jules-projects.svg" alt="In The Lab (Projects)" width="100%" />
 
   <br/><br/>
 
