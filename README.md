@@ -4,7 +4,7 @@ I build web apps, Windows desktop tools, and interactive projects. See my [portf
 
 | Project | What to try |
 | --- | --- |
-| [SnapHarbor](https://github.com/DR-WRITES-ALOT/SnapHarbor) | Transfer Android photos to Windows over USB. |
+| [SnapHarbor](https://github.com/DR-WRITES-ALOT/SnapHarbor) | Automatically sync Android photos to Windows over USB. |
 | [Eeveelution Boot](https://github.com/DR-WRITES-ALOT/eeveelution-boot) | Preview an animated Rust UEFI boot selector or try it in QEMU. |
 | [YASB Wallpaper Gallery](https://github.com/DR-WRITES-ALOT/yasb-wallpaper-gallery) | Browse wallpapers and preview the circular reveal on Windows 11. |
 | [FLOW](https://github.com/DR-WRITES-ALOT/FLOW) | Run a seeded transit journey and try a disruption recovery. |
