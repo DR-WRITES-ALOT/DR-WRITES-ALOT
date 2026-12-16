@@ -109,17 +109,17 @@
         <rect width="8" height="8" rx="4" fill="#FFB347"/>
         <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 14]</text>
         <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">FLOW</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">SnapHarbor</text>
         <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
       
       <!-- Log 2 -->
       <g transform="translate(30, 105)">
         <rect width="8" height="8" rx="4" fill="#50E3C2"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 13]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">create</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">eeveelution-boot</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Created branch</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 14]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">Portfolio</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
       
       <!-- Log 3 -->
@@ -127,7 +127,7 @@
         <rect width="8" height="8" rx="4" fill="#4A90E2"/>
         <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 14]</text>
         <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">rapid-response..</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">android-memory..</text>
         <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
     </g>
