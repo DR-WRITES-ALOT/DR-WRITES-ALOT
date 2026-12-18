@@ -57,7 +57,7 @@
       <text x="70" y="140" class="stat-label" text-anchor="middle" dominant-baseline="central">⭐ Stars</text>
       
       <!-- Repos -->
-      <text x="190" y="100" class="stat-num" text-anchor="middle" dominant-baseline="central">11</text>
+      <text x="190" y="100" class="stat-num" text-anchor="middle" dominant-baseline="central">12</text>
       <text x="190" y="140" class="stat-label" text-anchor="middle" dominant-baseline="central">📦 Repos</text>
       
       <!-- Followers -->
@@ -107,10 +107,10 @@
       <!-- Log 1 -->
       <g transform="translate(30, 75)">
         <rect width="8" height="8" rx="4" fill="#FFB347"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 14]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">SnapHarbor</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 17]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">pr</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">UniCC</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Opened PR</text>
       </g>
       
       <!-- Log 2 -->
@@ -118,7 +118,7 @@
         <rect width="8" height="8" rx="4" fill="#50E3C2"/>
         <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 14]</text>
         <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">Portfolio</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">SnapHarbor</text>
         <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
       
@@ -127,7 +127,7 @@
         <rect width="8" height="8" rx="4" fill="#4A90E2"/>
         <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 14]</text>
         <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">android-memory..</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">Portfolio</text>
         <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
     </g>
