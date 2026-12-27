@@ -74,23 +74,23 @@
       
       <!-- Top Lang 1 -->
       <g transform="translate(30, 70)">
-        <text x="0" y="10" class="lang-label" dominant-baseline="central">TypeScript</text>
+        <text x="0" y="10" class="lang-label" dominant-baseline="central">Rust</text>
         <rect x="100" y="2" width="220" height="16" rx="8" fill="#F0F0F0"/>
-        <rect x="100" y="2" width="94" height="16" rx="8" class="bar-grow bar-1"/>
-        <text x="335" y="10" class="lang-pct" dominant-baseline="central">42%</text>
+        <rect x="100" y="2" width="62" height="16" rx="8" class="bar-grow bar-1"/>
+        <text x="335" y="10" class="lang-pct" dominant-baseline="central">28%</text>
       </g>
       
       <!-- Top Lang 2 -->
       <g transform="translate(30, 100)">
-        <text x="0" y="10" class="lang-label" dominant-baseline="central">Java</text>
+        <text x="0" y="10" class="lang-label" dominant-baseline="central">TypeScript</text>
         <rect x="100" y="2" width="220" height="16" rx="8" fill="#F0F0F0"/>
-        <rect x="100" y="2" width="31" height="16" rx="8" class="bar-grow bar-2"/>
-        <text x="335" y="10" class="lang-pct" dominant-baseline="central">14%</text>
+        <rect x="100" y="2" width="62" height="16" rx="8" class="bar-grow bar-2"/>
+        <text x="335" y="10" class="lang-pct" dominant-baseline="central">28%</text>
       </g>
       
       <!-- Top Lang 3 -->
       <g transform="translate(30, 130)">
-        <text x="0" y="10" class="lang-label" dominant-baseline="central">Python</text>
+        <text x="0" y="10" class="lang-label" dominant-baseline="central">Java</text>
         <rect x="100" y="2" width="220" height="16" rx="8" fill="#F0F0F0"/>
         <rect x="100" y="2" width="31" height="16" rx="8" class="bar-grow bar-3"/>
         <text x="335" y="10" class="lang-pct" dominant-baseline="central">14%</text>
@@ -107,28 +107,28 @@
       <!-- Log 1 -->
       <g transform="translate(30, 75)">
         <rect width="8" height="8" rx="4" fill="#FFB347"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 17]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">create</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">UniCC</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Created branch</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 26]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">SnapHarbor</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
       
       <!-- Log 2 -->
       <g transform="translate(30, 105)">
         <rect width="8" height="8" rx="4" fill="#50E3C2"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 17]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">pr</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">UniCC</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Opened PR</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 26]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">SnapHarbor</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
       
       <!-- Log 3 -->
       <g transform="translate(30, 135)">
         <rect width="8" height="8" rx="4" fill="#4A90E2"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 14]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">SnapHarbor</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 17]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">create</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">UniCC</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Created branch</text>
       </g>
     </g>
   </g>
