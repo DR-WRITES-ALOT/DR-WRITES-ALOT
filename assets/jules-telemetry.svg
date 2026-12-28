@@ -125,10 +125,10 @@
       <!-- Log 3 -->
       <g transform="translate(30, 135)">
         <rect width="8" height="8" rx="4" fill="#4A90E2"/>
-        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 17]</text>
-        <text x="110" y="4" class="log-action" dominant-baseline="central">create</text>
-        <text x="175" y="4" class="log-repo" dominant-baseline="central">UniCC</text>
-        <text x="340" y="4" class="log-desc" dominant-baseline="central">Created branch</text>
+        <text x="20" y="4" class="log-date" dominant-baseline="central">[Dec 26]</text>
+        <text x="110" y="4" class="log-action" dominant-baseline="central">push</text>
+        <text x="175" y="4" class="log-repo" dominant-baseline="central">SnapHarbor</text>
+        <text x="340" y="4" class="log-desc" dominant-baseline="central">Pushed to branch</text>
       </g>
     </g>
   </g>
